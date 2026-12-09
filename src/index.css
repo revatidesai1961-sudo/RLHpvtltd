@@ -195,3 +195,46 @@ html,body{background:#fff;color:#172d25}
 .footer-bottom{border-color:#526e60}
 .brand-logo{filter:none}
 @media(max-width:700px){.approach{background:#fff!important}}
+
+/* RLH premium identity: white + signature orange, with charcoal as the sole supporting neutral */
+:root{--brand:#FE6004;--gold:#FE6004;--green:#262626;--deep:#202020;--ivory:#FFFFFF;--ink:#262626;--muted:#6D6D6D}
+html,body,#root{background:#FFFFFF;color:#262626}
+body{background:#FFFFFF;color:#262626}
+.topline{background:#FFFFFF!important;color:#262626;border-bottom:1px solid #eeeeee}
+.topline-tag,.eyebrow,.category-meta{color:#FE6004!important}
+.header,.header.header,.product-detail-page .header{position:sticky;top:0;z-index:1000;background:#FFFFFF!important;color:#262626;box-shadow:0 2px 14px rgba(0,0,0,.045)}
+.header .nav>a:not(.nav-cta){color:#343434}
+.nav-cta,.button-gold{background:#FE6004!important;color:#FFFFFF!important}
+.hero{background:#262626}
+.hero-shade{background:linear-gradient(90deg,rgba(20,20,20,.84) 0%,rgba(25,25,25,.55) 48%,rgba(25,25,25,.12) 100%)}
+.hero-note{color:#FFFFFF}
+.intro,.approach,.values,.services-section,.product-intro{background:#FFFFFF!important;color:#262626}
+.products-section,.product-content,.enquiry-section{background:#F7F7F7!important;color:#262626}
+.intro h2,.section-heading h2,.approach h2,.value-heading h2,.category-card h3,.capability h4,.value-grid h3,.text-link{color:#262626}
+.intro h2 em,.section-heading h2 em,.approach h2 em,.process-section h2 em,.value-heading h2 em,.enquiry-copy h2 em{color:#FE6004}
+.intro-bottom p,.section-heading>p,.approach-copy>p,.category-card p,.capability p,.value-grid p,.enquiry-copy>p{color:#666666}
+.vertical-line{background:#FE6004}
+.process-section,.product-service,.footer{background:#262626!important;color:#FFFFFF!important}
+.process-section h2,.product-service h2,.footer h2,.footer h3,.footer-top>p{color:#FFFFFF!important}
+.process-step{border-color:#666666}
+.process-step h3,.process-grid h3{color:#FFFFFF}
+.process-step p,.product-service-grid p{color:#D0D0D0}
+.footer{padding-top:56px;padding-bottom:26px}
+.footer-top{padding-bottom:58px}
+.footer-top>p{font-size:clamp(28px,3vw,38px);line-height:1.35;font-weight:500}
+.footer-top>p em{color:#FE6004!important}
+.back-top{color:#FE6004}
+.footer-bottom{border-color:#555555;color:#E0E0E0}
+.brand-logo{width:294px;height:86px;object-fit:contain;object-position:left center}
+.brand-footer .brand-logo{width:314px;height:92px}
+.service-tile{background:#F7F7F7;border-color:#E7E7E7;color:#262626}
+.service-tile:hover{background:#FFFFFF;border-color:#FE6004}
+.service-tile h3,.service-tile b{color:#262626}
+.service-tile>span{color:#FE6004}
+.service-tile p{color:#666666}
+.product-detail-page .product-intro,.product-cta{background:#FFFFFF!important;color:#262626}
+.product-content-block{background:#FFFFFF;border-color:#E7E7E7}
+.spec-panel{background:#F7F7F7}
+.product-bullets li{border-color:#E7E7E7;color:#555555}
+@media(max-width:1000px){.brand-logo{width:254px;height:76px}.brand-footer .brand-logo{width:274px;height:82px}}
+@media(max-width:700px){.brand-logo{width:199px;height:66px}.brand-footer .brand-logo{width:224px;height:72px}.header{position:sticky;top:0}.footer-top>p{font-size:26px}}
