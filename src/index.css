@@ -29,3 +29,76 @@ body{top:0!important}.skiptranslate iframe{visibility:hidden!important}
 .google-translate-hidden{position:absolute!important;left:-9999px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important}
 @media(max-width:1000px){.language-wrap{margin-left:8px}.language-wrap select{min-width:105px}}
 @media(max-width:700px){.header{flex-wrap:wrap}.language-wrap{position:absolute;right:58px;top:17px;margin:0}.language-wrap select{min-width:100px;padding-top:9px;padding-bottom:9px}.nav.open{padding-top:22px}.intro{padding-top:65px;padding-bottom:68px}.products-section{padding:65px 0 72px}.approach{padding-top:68px;padding-bottom:70px}.approach-visual{height:380px}.process-section{padding:65px 0 70px}.values{padding-top:65px;padding-bottom:70px}.enquiry-section{padding:65px 0}}
+
+/* RLH premium palette: warm stone, soft ivory, charcoal and signature orange */
+:root{--ivory:#f3f0ea;--ink:#252525;--muted:#68645e;--green:#252525;--deep:#252525;background:#f3f0ea;color:#252525}
+body{background:#f3f0ea;color:#252525;font-size:15px}
+.header{background:#f3f0ea}
+.topline{background:#f3f0ea;border-bottom:1px solid #e1dbd2}
+.intro{background:#f3f0ea}
+.products-section{background:#e9e3da}
+.approach{background:#f3f0ea}
+.process-section{background:#e9e3da;color:#252525;border-top:1px solid #ddd4c9;border-bottom:1px solid #ddd4c9}
+.process-step{border-color:#cfc5b8}
+.process-step p{color:#625e58}
+.values{background:#f3f0ea}
+.enquiry-section{background:#e9e3da;color:#252525}
+.enquiry-form{background:#fff}
+.footer{background:#252525;color:#f5f1ea}
+.brand-footer .brand-name{color:#f5f1ea}
+.footer-bottom{border-color:#57524b;color:#d0cbc3}
+.footer-top>p{color:#f5f1ea}
+.brand-logo{width:270px;height:76px;object-fit:contain}
+.brand-footer .brand-logo{width:290px;height:82px}
+.brand{gap:18px}
+.brand-name{font-size:13px;letter-spacing:2.4px}
+.nav{font-size:14px;gap:28px}
+.topline{font-size:10px}
+.topline-tag{font-size:10px}
+.world-clocks b{font-size:9px}
+.world-clocks time{font-size:13px}
+.hero-copy,.intro-bottom p,.section-heading>p,.approach-copy>p,.enquiry-copy>p{font-size:15px;line-height:1.9}
+.eyebrow{font-size:11px;letter-spacing:2.3px}
+.category-card p,.capability p,.process-step p,.value-grid p{font-size:13px;line-height:1.85}
+.category-meta,.card-link,.form-note,.form-title{font-size:11px}
+.category-card h3{font-size:23px}
+.capability h4,.value-grid h3{font-size:20px}
+.process-step h3{font-size:25px}
+.enquiry-form label{font-size:12px}
+.enquiry-form input,.enquiry-form textarea,.enquiry-form select{font-size:14px}
+.contact-lines{font-size:13px}
+.footer-bottom{font-size:11px}
+.language-wrap select{font-size:13px;min-width:145px;padding:13px 34px 13px 14px}
+.category-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 26px}
+.category-image{height:310px}
+.product-hero{min-height:560px;position:relative;display:flex;align-items:center;color:#fff;overflow:hidden;background:#252525}
+.product-hero-photo,.product-hero-overlay{position:absolute;inset:0}
+.product-hero-photo{background-size:cover;background-position:center}
+.product-hero-overlay{background:linear-gradient(90deg,rgba(25,25,25,.86),rgba(25,25,25,.35))}
+.product-hero-content{position:relative;z-index:1;margin-left:10%;max-width:760px;padding:80px 0}
+.product-back{display:block;color:#fff;font-size:13px;margin-bottom:38px}
+.product-hero h1{font-family:'Playfair Display',serif;font-size:clamp(48px,6vw,78px);line-height:1.05;margin:22px 0;color:#fff}
+.product-hero-content>p{font-size:17px;line-height:1.8;max-width:620px;color:#f0ece6;margin-bottom:30px}
+.product-intro{padding-top:100px;padding-bottom:95px;display:grid;grid-template-columns:25% 1fr;gap:7%;background:#f3f0ea}
+.product-intro h2,.product-content h2,.product-cta h2{font-family:'Playfair Display',serif;font-size:clamp(36px,4vw,52px);line-height:1.1;font-weight:500;margin:0 0 24px;color:#252525}
+.product-intro h2 em,.product-cta h2 em{color:#fe6004}
+.product-intro p{font-size:16px;line-height:1.95;color:#625e58;max-width:850px}
+.product-content{display:grid;grid-template-columns:1fr 1fr;gap:30px;padding-top:0;padding-bottom:100px;background:#f3f0ea}
+.product-content-block{padding:42px;background:#fff;border:1px solid #e7e0d6}
+.product-content h2{font-size:32px;margin-top:15px}
+.spec-panel{background:#e9e3da}
+.product-bullets{list-style:none;padding:0;margin:24px 0 0}
+.product-bullets li{font-size:15px;line-height:1.6;padding:15px 0 15px 25px;border-bottom:1px solid #e4ded5;position:relative;color:#514d47}
+.product-bullets li:before{content:'＋';position:absolute;left:0;color:#fe6004}
+.product-service{background:#252525;color:#fff;padding:95px 0}
+.product-service h2{font-family:'Playfair Display',serif;font-size:clamp(38px,4.5vw,58px);font-weight:500;line-height:1.1;margin:22px 0 50px}
+.product-service h2 em{color:#fe6004}
+.product-service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.product-service-grid>div{border-top:1px solid #5c5750;padding-top:20px}
+.product-service-grid b{color:#fe6004;font-size:12px}
+.product-service-grid h3{font-family:'Playfair Display',serif;font-size:22px;font-weight:500}
+.product-service-grid p{font-size:14px;line-height:1.85;color:#d4cec5}
+.product-cta{display:flex;justify-content:space-between;align-items:center;padding-top:80px;padding-bottom:80px;background:#e9e3da}
+.not-found{padding:100px;text-align:center}
+@media(max-width:1000px){.category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.brand-logo{width:220px;height:65px}.brand-footer .brand-logo{width:240px;height:70px}.nav{font-size:13px}.product-service-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.brand-logo{width:175px;height:55px}.brand-footer .brand-logo{width:205px;height:62px}.brand-name{font-size:10px}.nav{font-size:14px}.category-grid{grid-template-columns:1fr 1fr}.category-image{height:240px}.product-hero{min-height:520px}.product-hero-content{margin:0 7%;padding:65px 0}.product-hero h1{font-size:46px}.product-intro{display:block;padding-top:65px;padding-bottom:60px}.product-intro .eyebrow{display:block;margin-bottom:24px}.product-content{display:block;padding-bottom:65px}.product-content-block{padding:25px;margin-bottom:16px}.product-service{padding:65px 0}.product-service-grid{grid-template-columns:1fr 1fr;gap:25px 18px}.product-service-grid h3{font-size:19px}.product-cta{display:block;padding-top:60px;padding-bottom:60px}.product-cta .button{margin-top:20px}.world-clocks{gap:9px}}
