@@ -166,3 +166,32 @@ body{background:#f3f0e8;color:#202824}
 .product-content-block{background:#f3f0e8;border-color:#d8d0c3}
 .spec-panel{background:#e2dbcf}
 .product-bullets li{border-color:#d8d0c3;color:#514f49}
+
+/* Premium RLH palette: clean white, deep forest green, quiet sage-grey, orange */
+:root{--ivory:#ffffff;--ink:#172d25;--muted:#64736b;--green:#183b2e;--deep:#102c22}
+html,body{background:#fff;color:#172d25}
+.topline{background:#fff;border-bottom:1px solid #e6ebe7;color:#244136}
+.header,.intro,.values,.services-section,.product-intro{background:#fff!important;color:#172d25}
+.products-section,.product-content,.enquiry-section{background:#f1f5f2!important;color:#172d25}
+.approach{background:#fff!important;color:#172d25}
+.process-section,.product-service,.footer{background:#173b2e!important;color:#fff}
+.process-section h2,.product-service h2,.footer h2,.footer h3{color:#fff}
+.process-step{border-color:#547064}
+.process-step p,.product-service-grid p{color:#d6e2db}
+.process-grid h3{color:#fff}
+.value-grid>div{border-color:#dce5df}
+.category-card{background:#fff}
+.category-card h3,.section-heading h2,.intro h2,.approach h2,.value-heading h2{color:#172d25}
+.eyebrow,.category-meta{color:#d85b12}
+.button-gold,.nav-cta{background:#fe6004;color:#fff}
+.services-section{background:#fff!important}
+.service-tile{background:#f1f5f2;border-color:#dfe8e2;color:#172d25}
+.service-tile:hover{background:#fff;border-color:#fe6004}
+.service-tile p{color:#586b60}
+.product-detail-page .header,.product-detail-page .product-intro,.product-cta{background:#fff!important;color:#172d25}
+.product-content-block{background:#fff;border-color:#dfe8e2}
+.spec-panel{background:#f1f5f2}
+.product-bullets li{border-color:#e1e9e4;color:#405348}
+.footer-bottom{border-color:#526e60}
+.brand-logo{filter:none}
+@media(max-width:700px){.approach{background:#fff!important}}
