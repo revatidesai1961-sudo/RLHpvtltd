@@ -139,3 +139,30 @@ body{background:#f7f5f1;color:#1d2b38}
 .product-bullets li{border-color:#d6dfe5;color:#455460}
 @media(max-width:1000px){.services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.brand-logo{width:250px;height:72px}.brand-footer .brand-logo{width:270px;height:78px}}
 @media(max-width:700px){.services-section{padding:70px 0}.services-grid{grid-template-columns:1fr 1fr;gap:12px}.service-tile{min-height:250px;padding:20px 16px}.service-tile h3{font-size:21px;margin-top:25px}.service-tile p{font-size:13px}.brand-logo{width:195px;height:62px}.brand-footer .brand-logo{width:220px;height:68px}}
+
+/* Restore original RLH forest-green, warm ivory, charcoal and orange palette */
+:root{--ivory:#f3f0e8;--ink:#202824;--muted:#6d716b;--green:#243b32;--deep:#1d3029}
+body{background:#f3f0e8;color:#202824}
+.header,.intro,.approach,.values{background:#f3f0e8;color:#202824}
+.topline{background:#e9e5dc;border-bottom:1px solid #d9d2c5;color:#29372f}
+.products-section,.enquiry-section{background:#e8e2d7;color:#202824}
+.process-section,.product-service,.footer{background:#1d3029;color:#f3f0e8}
+.process-step{border-color:#59685f}
+.process-step p,.product-service-grid p{color:#d6d9d2}
+.process-grid h3,.process-section h2{color:#fff}
+.value-grid>div{border-color:#d7d0c4}
+.category-card{background:#f3f0e8}
+.category-card h3,.section-heading h2,.intro h2,.approach h2,.value-heading h2{color:#202824}
+.category-meta,.eyebrow{color:#d85b12}
+.button-gold,.nav-cta{background:#fe6004;color:#fff}
+.footer{background:#1d3029}
+.footer-bottom{border-color:#526157}
+.services-section{background:#f3f0e8;color:#202824}
+.service-tile{background:#e8e2d7;border-color:#d8d0c3;color:#202824}
+.service-tile:hover{background:#fff;border-color:#fe6004}
+.service-tile p{color:#62675f}
+.product-detail-page .header,.product-intro,.product-cta{background:#f3f0e8}
+.product-content{background:#e8e2d7}
+.product-content-block{background:#f3f0e8;border-color:#d8d0c3}
+.spec-panel{background:#e2dbcf}
+.product-bullets li{border-color:#d8d0c3;color:#514f49}
