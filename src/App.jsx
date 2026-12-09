@@ -24,15 +24,14 @@ function WorldClockStrip(){
   return <div className="topline"><span className="topline-tag">INDIAN ORIGINS · GLOBAL OPPORTUNITIES</span><div className="world-clocks">{timeZones.map(([label,zone])=><span key={zone}><b>{label}</b><time>{new Intl.DateTimeFormat('en-GB',{timeZone:zone,hour:'2-digit',minute:'2-digit',hour12:false}).format(now)}</time></span>)}</div></div>
 }
 function LanguageSelector(){
-  const [open,setOpen] = useState(false)
-  const [languages,setLanguages] = useState([])
-  const [selected,setSelected] = useState('English')
+  const [language,setLanguage]=useState('en')
   useEffect(()=>{
     const init=()=>{
-      if(!window.google?.translate?.TranslateElement || document.getElementById('google_translate_element')?.dataset.ready==='1') return
-      new window.google.translate.TranslateElement({pageLanguage:'en',autoDisplay:false},'google_translate_element')
-      const target=document.getElementById('google_translate_element')
-      if(target) target.dataset.ready='1'
+      if(!window.google?.translate?.TranslateElement) return
+      if(!document.getElementById('google_translate_element')?.dataset.ready){
+        new window.google.translate.TranslateElement({pageLanguage:'en',autoDisplay:false},'google_translate_element')
+        document.getElementById('google_translate_element').dataset.ready='1'
+      }
     }
     window.googleTranslateElementInit=init
     if(!document.querySelector('script[data-google-translate]')){
@@ -41,29 +40,24 @@ function LanguageSelector(){
       script.async=true
       script.dataset.googleTranslate='true'
       document.body.appendChild(script)
-    } else init()
-    const poll=setInterval(()=>{
-      const select=document.querySelector('#google_translate_element select')
-      if(select && select.options.length>1){
-        const items=Array.from(select.options).map(o=>({value:o.value,label:o.textContent.trim()})).filter(o=>o.value)
-        setLanguages(items)
-        clearInterval(poll)
-      }
-    },500)
-    return()=>clearInterval(poll)
+    } else if(window.google?.translate) init()
   },[])
-  const choose=(lang)=>{
-    if(lang.value==='en'){
+  const choose=(code)=>{
+    setLanguage(code)
+    if(code==='en'){
       document.cookie='googtrans=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/'
       document.cookie='googtrans=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/;domain='+location.hostname
       location.reload()
       return
     }
-    const select=document.querySelector('#google_translate_element select')
-    if(select){select.value=lang.value;select.dispatchEvent(new Event('change',{bubbles:true}));setSelected(lang.label)}
-    setOpen(false)
+    const apply=()=>{
+      const select=document.querySelector('#google_translate_element select')
+      if(select){select.value=code;select.dispatchEvent(new Event('change',{bubbles:true}))}
+      else setTimeout(apply,350)
+    }
+    apply()
   }
-  return <div className="language-wrap"><button className="language-trigger" type="button" onClick={()=>setOpen(v=>!v)} aria-expanded={open}><Globe2 size={15}/><span>{selected}</span><span className="language-caret">⌄</span></button>{open&&<div className="language-menu">{(languages.length?languages:[{value:'en',label:'English'}]).map(lang=><button key={lang.value} type="button" onClick={()=>choose(lang)}>{lang.label}</button>)}</div>}<div id="google_translate_element" className="google-translate-hidden"/></div>
+  return <div className="language-wrap"><Globe2 size={16}/><select aria-label="Choose website language" value={language} onChange={e=>choose(e.target.value)}><option value="en">English</option><option value="ar">العربية</option><option value="bn">বাংলা</option><option value="zh-CN">中文</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="hi">हिन्दी</option><option value="it">Italiano</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="pt">Português</option><option value="ru">Русский</option><option value="es">Español</option><option value="ta">தமிழ்</option><option value="te">తెలుగు</option></select><div id="google_translate_element" className="google-translate-hidden"/></div>
 }
 function App(){
   const [menu,setMenu] = useState(false)
@@ -74,7 +68,7 @@ function App(){
     <WorldClockStrip/>
     <header className="header"><a className="brand" href="#"><img className="brand-logo" src="/images/brand/logo%20big.webp" alt="Rustica Lineage Heritage Pvt. Ltd." /><span className="brand-name">RUSTICA LINEAGE <b>HERITAGE</b></span></a>
       <button className="mobile-toggle" onClick={()=>setMenu(!menu)} aria-label="Toggle navigation">{menu?<X/>:<Menu/>}</button>
-      <nav className={menu?'nav open':'nav'}><a href="#about" onClick={()=>setMenu(false)}>Our Story</a><a href="#products" onClick={()=>setMenu(false)}>What We Source</a><a href="#approach" onClick={()=>setMenu(false)}>Our Approach</a><a href="#process" onClick={()=>setMenu(false)}>Export Process</a><a className="nav-cta" href="#enquiry" onClick={()=>setMenu(false)}>Enquire <ArrowUpRight size={15}/></a></nav>
+      <nav className={menu?'nav open':'nav'}><a href="#about" onClick={()=>setMenu(false)}>Our Story</a><a href="#products" onClick={()=>setMenu(false)}>What We Source</a><a href="#approach" onClick={()=>setMenu(false)}>Our Approach</a><a href="#process" onClick={()=>setMenu(false)}>Export Process</a><a className="nav-cta" href="#enquiry" onClick={()=>setMenu(false)}>Enquire <ArrowUpRight size={15}/></a></nav><LanguageSelector/>
     </header>
     <main>
       <section className="hero"><div className="hero-image"></div><div className="hero-shade"></div><div className="hero-content"><p className="eyebrow light">RUSTICA LINEAGE HERITAGE PVT. LTD.</p><h1>India’s heritage.<br/><em>In a world of</em><br/>possibilities.</h1><p className="hero-copy">Connecting global buyers with Indian craftsmanship, textiles and agricultural products through thoughtful sourcing and dependable trade coordination.</p><a className="button button-gold" href="#products">Explore our capabilities <ArrowRight size={17}/></a></div><div className="hero-note"><span>01 / 04</span><span>ROOTED IN INDIA · CONNECTED TO THE WORLD</span></div></section>
