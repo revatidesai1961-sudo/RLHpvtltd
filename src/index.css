@@ -102,3 +102,40 @@ body{background:#f3f0ea;color:#252525;font-size:15px}
 .not-found{padding:100px;text-align:center}
 @media(max-width:1000px){.category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.brand-logo{width:220px;height:65px}.brand-footer .brand-logo{width:240px;height:70px}.nav{font-size:13px}.product-service-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:700px){.brand-logo{width:175px;height:55px}.brand-footer .brand-logo{width:205px;height:62px}.brand-name{font-size:10px}.nav{font-size:14px}.category-grid{grid-template-columns:1fr 1fr}.category-image{height:240px}.product-hero{min-height:520px}.product-hero-content{margin:0 7%;padding:65px 0}.product-hero h1{font-size:46px}.product-intro{display:block;padding-top:65px;padding-bottom:60px}.product-intro .eyebrow{display:block;margin-bottom:24px}.product-content{display:block;padding-bottom:65px}.product-content-block{padding:25px;margin-bottom:16px}.product-service{padding:65px 0}.product-service-grid{grid-template-columns:1fr 1fr;gap:25px 18px}.product-service-grid h3{font-size:19px}.product-cta{display:block;padding-top:60px;padding-bottom:60px}.product-cta .button{margin-top:20px}.world-clocks{gap:9px}}
+
+/* RLH visual direction v2 — porcelain, deep ink blue and signature orange */
+:root{--ivory:#f7f5f1;--ink:#1d2b38;--muted:#5d6972;--green:#1d2b38;--deep:#172633}
+body{background:#f7f5f1;color:#1d2b38}
+.header,.intro,.approach,.values{background:#f7f5f1;color:#1d2b38}
+.topline{background:#e8edf1;border-bottom:1px solid #d5dde2;color:#253746}
+.products-section,.enquiry-section{background:#e8edf1;color:#1d2b38}
+.process-section,.product-service,.footer{background:#172633;color:#f7f5f1}
+.process-step{border-color:#52616d}
+.process-step p,.product-service-grid p{color:#d0d8dd}
+.process-grid h3,.process-section h2{color:#fff}
+.value-grid>div{border-color:#d7dfe3}
+.category-card{background:#f7f5f1}
+.category-card h3,.section-heading h2,.intro h2,.approach h2,.value-heading h2{color:#1d2b38}
+.category-meta,.eyebrow{color:#d9570a}
+.button-gold,.nav-cta{background:#fe6004;color:#fff}
+.footer{background:#172633}
+.footer-bottom{border-color:#46535e}
+.brand-logo{width:290px;height:82px;object-fit:contain;object-position:left center}
+.brand-footer .brand-logo{width:310px;height:88px}
+.brand-name{display:none!important}
+.services-section{background:#f7f5f1;padding:105px 0;color:#1d2b38}
+.services-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:48px}
+.service-tile{display:flex;flex-direction:column;min-height:280px;padding:30px 25px;background:#e8edf1;border:1px solid #d8e0e5;color:#1d2b38;transition:transform .25s,background .25s,border-color .25s}
+.service-tile:hover{transform:translateY(-5px);background:#fff;border-color:#fe6004}
+.service-tile>span{font-size:10px;letter-spacing:2px;color:#d9570a}
+.service-tile h3{font-family:'Playfair Display',serif;font-size:27px;line-height:1.15;font-weight:500;margin:38px 0 12px}
+.service-tile p{font-size:14px;line-height:1.8;color:#586773;flex:1}
+.service-tile b{font-size:12px;color:#d9570a;font-weight:600}
+.product-detail-page .header{background:#f7f5f1}
+.product-intro,.product-cta{background:#f7f5f1}
+.product-content{background:#e8edf1}
+.product-content-block{background:#f7f5f1;border-color:#d8e0e5}
+.spec-panel{background:#dfe6eb}
+.product-bullets li{border-color:#d6dfe5;color:#455460}
+@media(max-width:1000px){.services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.brand-logo{width:250px;height:72px}.brand-footer .brand-logo{width:270px;height:78px}}
+@media(max-width:700px){.services-section{padding:70px 0}.services-grid{grid-template-columns:1fr 1fr;gap:12px}.service-tile{min-height:250px;padding:20px 16px}.service-tile h3{font-size:21px;margin-top:25px}.service-tile p{font-size:13px}.brand-logo{width:195px;height:62px}.brand-footer .brand-logo{width:220px;height:68px}}
