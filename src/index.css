@@ -11,3 +11,21 @@
 body{top:0!important}.skiptranslate iframe{visibility:hidden!important}
 @media(max-width:1000px){.world-clocks{gap:12px}.topline{padding-left:4%;padding-right:4%}.nav{gap:15px}.language-trigger{padding:10px}}
 @media(max-width:700px){.topline span:last-child{display:flex}.topline{min-height:56px;display:block;padding:6px 5%;}.topline-tag{display:block;font-size:8px;margin-bottom:5px}.world-clocks{justify-content:space-between;gap:5px}.world-clocks span{display:flex;flex-direction:column;gap:1px}.world-clocks b{font-size:6px}.world-clocks time{font-size:10px}.nav{align-items:stretch}.language-wrap{margin:0}.language-trigger{width:100%;justify-content:space-between}.language-menu{left:0;right:auto;width:100%}}
+
+/* Refined spacing: white canvas with intentional orange accents */
+.intro{padding-top:82px;padding-bottom:88px}
+.products-section{background:#fafafa;padding:82px 0 90px}
+.approach{padding-top:88px;padding-bottom:92px}
+.approach-visual{height:550px}
+.process-section{padding:78px 0 84px}
+.process-section h2{margin-bottom:42px}
+.values{padding-top:82px;padding-bottom:88px}
+.value-grid{margin-top:45px}
+.enquiry-section{padding:82px 0}
+.footer{padding-top:42px}
+.language-wrap{display:flex;align-items:center;gap:8px;position:relative;flex:0 0 auto;margin-left:18px;color:#fe6004}
+.language-wrap select{appearance:none;-webkit-appearance:none;border:1px solid #e5e5e5;background:#fff;color:#333;padding:11px 30px 11px 12px;font-size:11px;min-width:118px;cursor:pointer;border-radius:0;outline:none;background-image:linear-gradient(45deg,transparent 50%,#fe6004 50%),linear-gradient(135deg,#fe6004 50%,transparent 50%);background-position:calc(100% - 14px) 16px,calc(100% - 10px) 16px;background-size:4px 4px,4px 4px;background-repeat:no-repeat}
+.language-wrap select:focus{border-color:#fe6004}
+.google-translate-hidden{position:absolute!important;left:-9999px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important}
+@media(max-width:1000px){.language-wrap{margin-left:8px}.language-wrap select{min-width:105px}}
+@media(max-width:700px){.header{flex-wrap:wrap}.language-wrap{position:absolute;right:58px;top:17px;margin:0}.language-wrap select{min-width:100px;padding-top:9px;padding-bottom:9px}.nav.open{padding-top:22px}.intro{padding-top:65px;padding-bottom:68px}.products-section{padding:65px 0 72px}.approach{padding-top:68px;padding-bottom:70px}.approach-visual{height:380px}.process-section{padding:65px 0 70px}.values{padding-top:65px;padding-bottom:70px}.enquiry-section{padding:65px 0}}
