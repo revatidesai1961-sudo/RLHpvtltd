@@ -378,3 +378,45 @@ body{background:#FFFFFF;color:#252525}
  .buyer-partnership{grid-template-columns:1fr;gap:28px;padding-top:60px;padding-bottom:70px;}
  .partnership-points{grid-template-columns:1fr;}
 }
+
+/* Artisan network, Insights journal and footer newsletter */
+.header{position:sticky;top:0;z-index:50;box-shadow:0 5px 20px rgba(20,30,25,.045)}
+.artisan-network{display:grid;grid-template-columns:1.15fr .85fr;gap:9%;align-items:center;padding-top:105px;padding-bottom:110px;background:#fff}
+.artisan-network-copy h2,.insights-heading h1{font-family:'Playfair Display',serif;font-weight:500;font-size:clamp(42px,5vw,66px);line-height:1.08;letter-spacing:-1.4px;margin:22px 0 28px;color:#252525}
+.artisan-network-copy h2 em,.insights-heading h1 em{color:#fe6004}
+.artisan-network-copy p{font-size:15px;line-height:1.95;color:#686d68;max-width:680px}
+.artisan-network-visual{min-height:390px;background:linear-gradient(145deg,#173b2e,#10291f);padding:42px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff}
+.artisan-network-visual>span{font-size:10px;letter-spacing:2px;color:#ff9a62}
+.artisan-network-visual h3{font:500 42px/1.12 'Playfair Display',serif;margin:20px 0}
+.artisan-network-visual p{font-size:14px;line-height:1.8;color:#e4e9e4;max-width:330px}
+.insights-heading{padding-top:105px;padding-bottom:55px}
+.insights-heading h1{max-width:850px}
+.insights-heading>p{font-size:17px;line-height:1.8;color:#68716a;max-width:650px}
+.insights-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding-bottom:110px}
+.insight-card{display:block;background:#fff;border:1px solid #eee;transition:transform .25s,box-shadow .25s;padding-bottom:26px}
+.insight-card:hover{transform:translateY(-5px);box-shadow:0 18px 45px #17251b12}
+.insight-card img{width:100%;height:245px;object-fit:cover;display:block;margin-bottom:25px}
+.insight-card>.eyebrow,.insight-card h2,.insight-card p,.insight-card b{margin-left:25px;margin-right:25px}
+.insight-card h2{font:500 25px/1.2 'Playfair Display',serif;color:#252525;margin-top:14px;margin-bottom:12px}
+.insight-card p{font-size:14px;line-height:1.8;color:#69716b;min-height:75px}
+.insight-card b{display:flex;align-items:center;gap:10px;color:#fe6004;font-size:12px;margin-top:20px}
+.insight-hero{min-height:490px;background-size:cover;background-position:center;display:flex;align-items:center;color:#fff;padding:75px 10%}
+.insight-hero>div{max-width:760px}
+.insight-hero h1{font:500 clamp(44px,6vw,72px)/1.05 'Playfair Display',serif;margin:25px 0}
+.insight-hero p{font-size:17px;line-height:1.8;color:#f0f0ed;max-width:650px}
+.insight-article{max-width:850px;padding-top:75px;padding-bottom:100px}
+.insight-article>p{font-size:17px;line-height:2;color:#555f58;margin:0 0 28px}
+.insight-article .button{margin-top:25px}
+.newsletter{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;border-top:1px solid #ffffff35;border-bottom:1px solid #ffffff35;padding:35px 0;margin:28px 0 25px}
+.newsletter h3{font:500 29px/1.2 'Playfair Display',serif;color:#fff;margin:12px 0}
+.newsletter h3 em{color:#fe6004}
+.newsletter p{font-size:13px;line-height:1.7;color:#d4d8d4;margin:0}
+.newsletter form{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:start}
+.newsletter input{min-width:0;padding:15px 14px;border:1px solid #ffffff60;background:#ffffff12;color:#fff;font-size:14px;outline:none}
+.newsletter input::placeholder{color:#d0d5d1}
+.newsletter button{display:flex;align-items:center;gap:12px;border:0;background:#fe6004;color:#fff;padding:16px 19px;font-size:12px;cursor:pointer}
+.newsletter small{grid-column:1/-1;color:#c6cec8;font-size:10px;line-height:1.6}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.footer-policy-links{justify-content:center;flex-wrap:wrap}
+@media(max-width:900px){.insights-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.artisan-network{gap:5%}.artisan-network-visual{min-height:340px}}
+@media(max-width:700px){.artisan-network{display:flex;flex-direction:column;gap:35px;padding-top:70px;padding-bottom:75px}.artisan-network-visual{width:100%;min-height:300px;padding:28px}.artisan-network-visual h3{font-size:36px}.insights-heading{padding-top:70px;padding-bottom:35px}.insights-grid{grid-template-columns:1fr;padding-bottom:70px}.insight-card img{height:230px}.insight-hero{min-height:440px;padding:55px 7%}.insight-article{padding-top:50px;padding-bottom:70px}.insight-article>p{font-size:15px}.newsletter{grid-template-columns:1fr;gap:22px}.newsletter form{grid-template-columns:1fr auto}.newsletter button{padding:15px 12px}.footer-policy-links{justify-content:center}}
