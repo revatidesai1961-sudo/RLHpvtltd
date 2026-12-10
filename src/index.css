@@ -713,3 +713,31 @@ input,select,textarea,button{max-width:100%;min-width:0}
  .insight-article-section p{font-size:14px;line-height:1.85}
  .insight-hero{min-height:420px}
 }
+
+
+/* Contact page: one continuous full-width photographic backdrop behind copy and form */
+.enquiry-page main{
+  background:
+    linear-gradient(90deg,rgba(15,39,30,.78) 0%,rgba(24,45,35,.62) 48%,rgba(28,43,34,.45) 100%),
+    url("https://photoshop-api.adobe.io/v2/short-url/urn:aaid:ps:US:53cf9d48-d792-4dd1-833e-cdfa5e8d4bfe") center center/cover no-repeat;
+  background-attachment:fixed;
+}
+.enquiry-page-section{background:transparent!important;border:0;padding-top:82px;padding-bottom:100px}
+.enquiry-page-section .enquiry-layout{align-items:center;gap:8%}
+.enquiry-page-section .enquiry-copy{
+  position:static;min-height:0;padding:26px 0;background:none!important;
+  color:#fff;display:block;
+}
+.enquiry-page-section .enquiry-copy h2{color:#fff}
+.enquiry-page-section .enquiry-copy>p{color:#f2f3ef}
+.enquiry-page-section .enquiry-copy .contact-lines{color:#fff}
+.enquiry-page-section .enquiry-form{background:rgba(255,255,255,.97);box-shadow:0 22px 65px rgba(0,0,0,.16)}
+@media(max-width:700px){
+ .enquiry-page main{background-attachment:scroll;background-position:center}
+ .enquiry-page-section{padding-top:48px;padding-bottom:60px}
+ .enquiry-page-section .enquiry-copy{padding:8px 0 20px}
+}
+
+/* Category card imagery: keep the service photograph visually aligned with its title */
+.category-card:nth-child(19) .category-image,
+.category-card:nth-child(20) .category-image{background:#e9e6dc}
