@@ -318,3 +318,9 @@ body{background:#FFFFFF;color:#252525}
 .footer .brand-footer{display:inline-flex;align-items:center;justify-content:center;background:#FFFFFF;padding:8px 14px;min-height:116px;}
 .footer .brand-footer .brand-logo{width:270px;height:116px;object-fit:contain;object-position:center;}
 @media(max-width:700px){.footer .brand-footer{padding:6px 10px;min-height:96px}.footer .brand-footer .brand-logo{width:220px;height:96px}}
+
+/* One shared, sticky white navigation bar across the homepage, category pages and legal pages. */
+.site-header{position:sticky!important;top:0;z-index:1200;background:#FFFFFF!important;color:#252525;box-shadow:0 2px 16px rgba(25,35,30,.07);}
+.site-header .nav>a:not(.nav-cta){color:#343A36;}
+.site-header .nav-cta{background:#FE6004;color:#FFFFFF;}
+.product-detail-page .site-header,.legal-page .site-header{background:#FFFFFF!important;}
