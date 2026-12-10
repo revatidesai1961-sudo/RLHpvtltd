@@ -741,3 +741,14 @@ input,select,textarea,button{max-width:100%;min-width:0}
 /* Category card imagery: keep the service photograph visually aligned with its title */
 .category-card:nth-child(19) .category-image,
 .category-card:nth-child(20) .category-image{background:#e9e6dc}
+
+
+/* Contextual editorial images within RLH Journal articles */
+.insight-inline-image{margin:38px 0 44px;max-width:850px}
+.insight-inline-image img{display:block;width:100%;height:auto;max-height:470px;aspect-ratio:16/9;object-fit:cover}
+.insight-inline-image figcaption{font-size:12px;line-height:1.6;color:#727a73;margin-top:11px;letter-spacing:.1px}
+@media(max-width:700px){
+ .insight-inline-image{margin:28px 0 34px}
+ .insight-inline-image img{aspect-ratio:4/3}
+ .insight-inline-image figcaption{font-size:11px}
+}
