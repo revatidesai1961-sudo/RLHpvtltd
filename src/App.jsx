@@ -186,6 +186,15 @@ function EnquiryPage(){
 
 function App(){
   const [menu,setMenu] = useState(false)
+  useEffect(()=>{
+    if(window.location.pathname === '/' && window.location.hash){
+      const targetId = decodeURIComponent(window.location.hash.slice(1))
+      const timer = window.setTimeout(()=>{
+        document.getElementById(targetId)?.scrollIntoView({behavior:'smooth',block:'start'})
+      },180)
+      return ()=>window.clearTimeout(timer)
+    }
+  },[])
   const isEnquiry=window.location.pathname==='/enquiry' || window.location.pathname==='/enquiry/'
   if(isEnquiry) return <EnquiryPage/>
   const productSlug=window.location.pathname.match(/^\/products\/([^/]+)\/?$/)?.[1]
