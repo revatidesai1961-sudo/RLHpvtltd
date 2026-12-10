@@ -752,3 +752,56 @@ input,select,textarea,button{max-width:100%;min-width:0}
  .insight-inline-image img{aspect-ratio:4/3}
  .insight-inline-image figcaption{font-size:11px}
 }
+
+
+/* RLH Journal: restore a generous reading width and pair images with their sections */
+.insight-article{
+  width:min(100% - 9vw,1500px);
+  max-width:1500px;
+  margin-inline:auto;
+  padding-top:76px;
+  padding-bottom:110px;
+}
+.insight-article-section{
+  display:grid;
+  grid-template-columns:minmax(0,1.08fr) minmax(320px,.82fr);
+  gap:clamp(38px,6vw,100px);
+  align-items:center;
+  margin:0 0 clamp(70px,8vw,118px);
+}
+.insight-article-section:not(.has-image){
+  display:block;
+  max-width:1120px;
+  margin-left:auto;
+  margin-right:auto;
+}
+.insight-section-copy{min-width:0}
+.insight-article-section.image-left .insight-section-copy{grid-column:2;grid-row:1}
+.insight-article-section.image-left .insight-inline-image{grid-column:1;grid-row:1}
+.insight-article-section.image-right .insight-section-copy{grid-column:1;grid-row:1}
+.insight-article-section.image-right .insight-inline-image{grid-column:2;grid-row:1}
+.insight-article-section p{max-width:none}
+.insight-article-section h2{max-width:900px}
+.insight-inline-image{
+  width:100%;
+  max-width:none;
+  margin:0;
+}
+.insight-inline-image img{
+  width:100%;
+  height:clamp(270px,31vw,470px);
+  max-height:none;
+  aspect-ratio:4/3;
+  object-fit:cover;
+}
+.insight-inline-image figcaption{max-width:95%}
+.insight-article>.button{display:inline-flex;margin-top:10px}
+@media(max-width:800px){
+ .insight-article{width:calc(100% - 40px);padding-top:48px;padding-bottom:70px}
+ .insight-article-section{display:flex;flex-direction:column;align-items:stretch;gap:24px;margin-bottom:56px}
+ .insight-article-section.image-left,.insight-article-section.image-right{display:flex;flex-direction:column}
+ .insight-inline-image{order:2}
+ .insight-inline-image img{height:auto;aspect-ratio:16/10}
+ .insight-article-section h2{font-size:clamp(26px,7vw,34px)}
+ .insight-article-section p{font-size:15px;line-height:1.85}
+}
