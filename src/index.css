@@ -432,3 +432,16 @@ body{background:#FFFFFF;color:#252525}
 .enquiry-page-section .enquiry-copy{position:sticky;top:145px}
 .enquiry-page .footer{margin-top:0}
 @media(max-width:700px){.enquiry-page-intro{padding-top:45px;padding-bottom:25px}.enquiry-page-intro h1{font-size:46px}.enquiry-page-intro>p{font-size:15px}.enquiry-page-section{padding-top:20px;padding-bottom:65px}.enquiry-page-section .enquiry-copy{position:static}}
+
+/* RLH Journal subscription is a standalone page section, not footer content */
+.newsletter-section{display:block;width:100%;background:#214737;padding:14px 6.5% 18px;border-top:3px solid #FE6004}
+.newsletter-section .newsletter{max-width:1440px;margin:0 auto;padding:42px 0 38px;border-top:0;border-bottom:1px solid #ffffff45}
+.newsletter-section .newsletter h3{font-size:clamp(30px,3vw,42px);line-height:1.2}
+.newsletter-section .newsletter p{font-size:15px;line-height:1.75}
+.newsletter-section .newsletter small{font-size:12px}
+@media(max-width:700px){
+ .newsletter-section{padding:10px 7% 14px}
+ .newsletter-section .newsletter{grid-template-columns:1fr;gap:24px;padding:30px 0}
+ .newsletter-section .newsletter form{grid-template-columns:1fr}
+ .newsletter-section .newsletter button{justify-content:space-between}
+}
