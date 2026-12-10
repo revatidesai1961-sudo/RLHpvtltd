@@ -695,3 +695,21 @@ input,select,textarea,button{max-width:100%;min-width:0}
 @media(max-width:760px){
  .enquiry-page-section .enquiry-copy{min-height:380px;padding:34px 25px;background-position:center}
 }
+
+
+/* RLH Journal: readable long-form article layout */
+.insight-article{max-width:900px;padding-top:72px;padding-bottom:100px}
+.insight-article-section{margin:0 0 58px}
+.insight-article-section .eyebrow{display:block;margin-bottom:15px;font-size:9px;letter-spacing:1.8px}
+.insight-article-section h2{font-family:'Playfair Display',serif;font-weight:500;font-size:clamp(27px,3vw,38px);line-height:1.2;color:#173b2e;margin:0 0 22px;max-width:760px}
+.insight-article-section p{font-size:16px;line-height:2;color:#515b55;margin:0 0 19px;max-width:790px}
+.insight-article>.button{margin-top:8px}
+.insight-hero{background-size:cover;background-position:center;min-height:470px}
+.insight-card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.insights-grid{align-items:stretch}
+@media(max-width:700px){
+ .insight-article{padding-top:48px;padding-bottom:70px}
+ .insight-article-section{margin-bottom:42px}
+ .insight-article-section p{font-size:14px;line-height:1.85}
+ .insight-hero{min-height:420px}
+}
