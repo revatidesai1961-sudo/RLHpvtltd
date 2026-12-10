@@ -324,3 +324,32 @@ body{background:#FFFFFF;color:#252525}
 .site-header .nav>a:not(.nav-cta){color:#343A36;}
 .site-header .nav-cta{background:#FE6004;color:#FFFFFF;}
 .product-detail-page .site-header,.legal-page .site-header{background:#FFFFFF!important;}
+
+/* Refined footer logo treatment and centred legal navigation */
+.footer .brand-footer{border-radius:14px;overflow:hidden;background:#FFFFFF;padding:10px 16px;min-height:116px;}
+.footer .brand-footer .brand-logo{border-radius:8px;}
+.footer-policy-links{justify-content:center;text-align:center;align-items:center;gap:14px 28px;}
+.footer-policy-links a{font-size:12px;line-height:1.7;}
+
+/* Detailed enquiry form */
+.enquiry-form{border-radius:3px;}
+.enquiry-form .form-title{font-size:11px;letter-spacing:1.5px;align-items:center;gap:16px;flex-wrap:wrap;}
+.form-section-heading{display:flex;align-items:flex-start;gap:16px;padding:24px 0 18px;margin:8px 0 18px;border-top:1px solid #e6e3dc;}
+.form-section-heading>span{font-size:12px;letter-spacing:1px;color:#FE6004;padding-top:4px;}
+.form-section-heading h3{font-family:'Playfair Display',serif;font-size:23px;font-weight:500;color:#252525;margin:0 0 5px;}
+.form-section-heading p{font-size:13px;line-height:1.6;color:#737970;margin:0;}
+.enquiry-form label{font-size:13px;line-height:1.5;color:#515b54;margin-bottom:21px;}
+.enquiry-form input,.enquiry-form textarea,.enquiry-form select{font-family:inherit;font-size:15px;line-height:1.55;padding:13px 2px 11px;}
+.enquiry-form input::placeholder,.enquiry-form textarea::placeholder{color:#969b96;opacity:1;}
+.enquiry-form textarea{min-height:100px;}
+.enquiry-form .form-consent{display:flex;align-items:flex-start;gap:12px;font-size:12px;line-height:1.65;margin:12px 0 22px;}
+.enquiry-form .form-consent input{width:17px;height:17px;flex:0 0 17px;margin:2px 0 0;accent-color:#FE6004;}
+.form-consent a{color:#FE6004;text-decoration:underline;text-underline-offset:3px;}
+.enquiry-form .form-note{font-size:12px;line-height:1.7;margin-top:13px;}
+@media(max-width:700px){
+ .footer-policy-links{justify-content:center;gap:10px 18px;}
+ .footer .brand-footer{min-height:100px;padding:8px 12px;border-radius:12px;}
+ .form-section-heading h3{font-size:21px;}
+ .enquiry-form{padding:24px 20px;}
+ .enquiry-form .form-title{font-size:10px;}
+}
