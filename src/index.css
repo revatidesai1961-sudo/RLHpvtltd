@@ -353,3 +353,28 @@ body{background:#FFFFFF;color:#252525}
  .enquiry-form{padding:24px 20px;}
  .enquiry-form .form-title{font-size:10px;}
 }
+
+/* Expanded exporter capability content */
+.export-readiness{padding-top:110px;padding-bottom:110px;}
+.export-readiness .section-heading{margin-bottom:48px;}
+.export-readiness-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid rgba(35,50,42,.18);border-left:1px solid rgba(35,50,42,.18);}
+.export-readiness-grid article{padding:34px 36px 38px;border-right:1px solid rgba(35,50,42,.18);border-bottom:1px solid rgba(35,50,42,.18);}
+.export-readiness-grid article>span{font-size:10px;letter-spacing:1.35px;color:#FE6004;}
+.export-readiness-grid h3{font-family:'Playfair Display',serif;font-size:27px;font-weight:500;line-height:1.2;margin:18px 0 12px;color:#252525;}
+.export-readiness-grid p{font-size:15px;line-height:1.85;color:#66716a;margin:0 0 18px;}
+.export-readiness-grid ul{margin:0;padding:0;list-style:none;}
+.export-readiness-grid li{font-size:14px;line-height:1.65;padding:9px 0 9px 19px;position:relative;border-top:1px solid rgba(35,50,42,.1);color:#3f4942;}
+.export-readiness-grid li:before{content:'—';position:absolute;left:0;color:#FE6004;}
+.buyer-partnership{display:grid;grid-template-columns:1fr 1fr;gap:8%;padding-top:85px;padding-bottom:105px;}
+.buyer-partnership h2{font-family:'Playfair Display',serif;font-size:clamp(38px,4.4vw,64px);line-height:1.08;font-weight:500;margin:22px 0 0;color:#252525;}
+.buyer-partnership h2 em{color:#FE6004;font-style:normal;}
+.buyer-partnership-copy>p{font-size:16px;line-height:1.9;color:#657068;margin:0 0 26px;}
+.partnership-points{display:grid;grid-template-columns:1fr 1fr;gap:0 22px;}
+.partnership-points span{padding:15px 0;border-top:1px solid rgba(35,50,42,.18);font-size:14px;line-height:1.6;color:#37433b;}
+@media(max-width:760px){
+ .export-readiness{padding-top:70px;padding-bottom:70px;}
+ .export-readiness-grid{grid-template-columns:1fr;}
+ .export-readiness-grid article{padding:26px 22px 30px;}
+ .buyer-partnership{grid-template-columns:1fr;gap:28px;padding-top:60px;padding-bottom:70px;}
+ .partnership-points{grid-template-columns:1fr;}
+}
