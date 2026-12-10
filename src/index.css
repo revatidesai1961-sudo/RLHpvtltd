@@ -651,3 +651,20 @@ input,select,textarea,button{max-width:100%;min-width:0}
  .enquiry-form{padding-left:14px;padding-right:14px}
  .footer-policy-links{gap:9px 12px}
 }
+
+
+/* Tablet portrait: switch editorial split layouts to a comfortable single column. */
+@media(min-width:761px) and (max-width:900px){
+ .intro{grid-template-columns:1fr;gap:26px}
+ .approach{grid-template-columns:1fr;gap:34px}
+ .approach-visual{height:390px}
+ .product-intro{grid-template-columns:1fr;gap:18px}
+ .legal-body{grid-template-columns:1fr;gap:28px}
+ .legal-index{position:static;display:flex;flex-wrap:wrap;gap:10px 16px}
+ .legal-index b{width:100%}
+ .enquiry-layout{grid-template-columns:1fr;gap:32px}
+ .enquiry-copy{position:static}
+ .buyer-partnership{grid-template-columns:1fr;gap:24px}
+ .partnership-points{grid-template-columns:1fr 1fr}
+ .detail-note-grid{grid-template-columns:1fr 1fr}
+}
